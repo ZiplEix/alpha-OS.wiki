@@ -10,7 +10,6 @@ Welcome to the Alpha OS Wiki! This documentation aims to provide comprehensive i
 - [FAT16 File System](#fat16-file-system)
 - [Task State Segment (TSS)](#task-state-segment-tss)
 - [Contributing](#contributing)
-- [License](#license)
 
 ## Introduction
 
