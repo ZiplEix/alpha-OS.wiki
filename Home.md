@@ -22,23 +22,19 @@ The disk driver in Alpha OS is responsible for managing and interfacing with phy
 
 ## Virtual File System (VFS)
 
-The Virtual File System (VFS) in Alpha OS provides a uniform interface for interacting with different file systems. It abstracts the complexities of individual file systems, allowing the operating system to support multiple file systems seamlessly. For more details, refer to the [VFS Documentation](https://github.com/ZiplEix/alpha-OS/blob/master/docs/vfs_documentation.md).
+The Virtual File System (VFS) in Alpha OS provides a uniform interface for interacting with different file systems. It abstracts the complexities of individual file systems, allowing the operating system to support multiple file systems seamlessly. For more details, refer to the [VFS Documentation](https://github.com/ZiplEix/alpha-OS/wiki/Virtual-File-System-(VFS)).
 
 ## FAT16 File System
 
-The FAT16 file system is a simple and widely used file system that has been implemented in Alpha OS. It provides a straightforward way to manage files and directories, making it an excellent choice for learning and experimentation. For more details, refer to the [FAT16 Documentation](https://github.com/ZiplEix/alpha-OS/blob/master/docs/fat16_documentation.md).
+The FAT16 file system is a simple and widely used file system that has been implemented in Alpha OS. It provides a straightforward way to manage files and directories, making it an excellent choice for learning and experimentation. For more details, refer to the [FAT16 Documentation](https://github.com/ZiplEix/alpha-OS/wiki/FAT16).
 
 ## Task State Segment (TSS)
 
-The Task State Segment (TSS) is a crucial component for managing task switching, interrupt handling, and privilege level management in the x86 architecture. The TSS implementation in Alpha OS enables efficient task switching and handling of interrupts and exceptions. For more details, refer to the [TSS Documentation](https://github.com/ZiplEix/alpha-OS/blob/master/docs/tss_documentation.md).
+The Task State Segment (TSS) is a crucial component for managing task switching, interrupt handling, and privilege level management in the x86 architecture. The TSS implementation in Alpha OS enables efficient task switching and handling of interrupts and exceptions. For more details, refer to the [TSS Documentation](https://github.com/ZiplEix/alpha-OS/wiki/Task-State-Segment-(TSS)).
 
 ## Contributing
 
 We welcome contributions to the Alpha OS project! If you're interested in contributing, please check out our [Contributing Guide](https://github.com/ZiplEix/alpha-OS/blob/master/CONTRIBUTING.md) for more information on how to get started.
-
-## License
-
-Alpha OS is licensed under the MIT License. For more details, refer to the [License](https://github.com/ZiplEix/alpha-OS/blob/master/LICENSE).
 
 ---
 
