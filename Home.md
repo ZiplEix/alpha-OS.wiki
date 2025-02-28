@@ -18,7 +18,7 @@ Alpha OS is a modern operating system designed to be simple, modular, and effici
 
 ## Disk Driver
 
-The disk driver in Alpha OS is responsible for managing and interfacing with physical storage devices. It handles tasks such as reading and writing data, initializing the disk, and managing disk streams. For more details, refer to the [Disk Driver Documentation](https://github.com/ZiplEix/alpha-OS/blob/master/docs/disk_driver_documentation.md).
+The disk driver in Alpha OS is responsible for managing and interfacing with physical storage devices. It handles tasks such as reading and writing data, initializing the disk, and managing disk streams. For more details, refer to the [Disk Driver Documentation](https://github.com/ZiplEix/alpha-OS/wiki/Disk-driver).
 
 ## Virtual File System (VFS)
 
